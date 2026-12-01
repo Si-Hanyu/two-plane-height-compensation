@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference_span_mm": 400,
+  "max_allowed_percent": 0.08,
+  "results": [
+    {
+      "target": "Parallel plane Z=150 mm",
+      "mean_percent_error": 0.02148206384709939,
+      "max_percent_error": 0.05945672399658732
+    },
+    {
+      "target": "Tilted plane 0.03X - 0.02Y + Z - 160 = 0",
+      "mean_percent_error": 0.02280814553373089,
+      "max_percent_error": 0.05603591337318821
+    }
+  ]
+}

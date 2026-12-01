@@ -1,0 +1,90 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 196,
+      "sha256": "ac2eee7bf6f32b4a59f9dc8a7ff083ea0196aa21ddbd39c2c9f26584ed7d71cd"
+    },
+    {
+      "path": "cli.py",
+      "bytes": 2900,
+      "sha256": "e8de9a2b1e70094b9ca7a20a3c755c87f696eb12cdbe58007796c37a7f88969c"
+    },
+    {
+      "path": "examples\\calibration.json",
+      "bytes": 588,
+      "sha256": "c9c316a5c339142aa0c2bab8ff56152e23853668ca1d3b330fb917f60c01d941"
+    },
+    {
+      "path": "examples\\results\\mapping.json",
+      "bytes": 2327,
+      "sha256": "e91314bb7b9e7265c9a4eebeef0fafd909d43145561ed8f7a95ed240516d5644"
+    },
+    {
+      "path": "examples\\results\\verification.json",
+      "bytes": 440,
+      "sha256": "8af293bbbadc659d787809b1b112f8d95c6e1f0012d79cf755a042367e376cc4"
+    },
+    {
+      "path": "examples\\results\\verification.png",
+      "bytes": 125654,
+      "sha256": "005792fed2ad6b184800d9c98d5e044cc5deb98c3eeb74b5814afe62954c43db"
+    },
+    {
+      "path": "eye_to_hand_height_trajectory.png",
+      "bytes": 167324,
+      "sha256": "07dfe07e8968d9528eeece47b274a2c83a55da802aae2a264f723927070685f6"
+    },
+    {
+      "path": "main.py",
+      "bytes": 9530,
+      "sha256": "c69ef0172024b4846f321aa1c4c5a6e43b96b46e16e4a79adc3266417817b6c5"
+    },
+    {
+      "path": "plot_calibration_trajectory.py",
+      "bytes": 2801,
+      "sha256": "ca3ab4a003d25a2e0a19e34a974755c825a8169e1a5924ac2e469e5e915d5505"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2048,
+      "sha256": "b6e08dce89ceb042523c4abea1ca07376a0334dfdb4f249a2b6334bbc3d24df1"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "bytes": 245,
+      "sha256": "21478e00fb93955b1ec2263dc14fe21ed6ce4aa7e0d25f22d7d15738ff72ed35"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 66,
+      "sha256": "791b6e99296289e97c91959b85fe7e3949f8f371139240ab2f498aaed5eb13b8"
+    },
+    {
+      "path": "test_height_compensation.py",
+      "bytes": 2738,
+      "sha256": "c9e93b5dbb25480f24215fc19e1da377663857379f8ea4bd3689126caa28b413"
+    },
+    {
+      "path": "two_plane_ray_verification.png",
+      "bytes": 125654,
+      "sha256": "005792fed2ad6b184800d9c98d5e044cc5deb98c3eeb74b5814afe62954c43db"
+    },
+    {
+      "path": "verify_synthetic.py",
+      "bytes": 5522,
+      "sha256": "6bfe50b7bc32c8db78a8b04e346206a8446ac540d99f4d59e56a82a7a4fa42f5"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 7,
+      "sha256": "4ca8bbd3c595ee306226c6996b32b8d47a900217c55a7ed0cfc868ee444f34f1"
+    }
+  ]
+}
